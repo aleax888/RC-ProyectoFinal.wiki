@@ -15,6 +15,8 @@ Recibe el frame de parte del Nodo Principal, extrae los componentes del frame si
 
 ## [Protocolos](https://docs.google.com/spreadsheets/d/1GBJLWFOP086h2bJ9CBntwlumGk2YIivpcXncU-gszEU/edit#gid=0)
 
+## [Diagramas](https://lucid.app/lucidchart/48f8bf2d-b6e7-4ebe-bb23-8857eb633d5b/edit?invitationId=inv_73ac1b6a-9dea-486b-bde6-b75fce4275a9&page=0_0#)
+
 ## Comandos
 
 1. ### CREATE
