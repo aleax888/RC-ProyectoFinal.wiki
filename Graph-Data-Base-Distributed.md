@@ -2,12 +2,12 @@
 ### Cliente
 El cliente esencialmente va a encargarse de interpretar los comandos CRUD escritos por consola, identifica la función Create, Read, Update y Delete. También identifica los valores de los comandos, como los nodos de data, atributos y relaciones. Con todos estos datos extraídos de los comandos es capaz de armar un frame rigiéndose en el protocolo, el cual será enviado al Nodo principal.
 
-### Cluster:
+### Cluster
 Los componentes de este cluster son nodos, que se pueden distinguir entre un nodo principal (que actuará como servidor) y una cantidad indefinida de nodos de almacenamiento.
 
 ![Estructura](https://github.com/aleax888/RC-ProyectoFinal/blob/main/Images/Estructura.png)
 
-### Nodo Principal:
+### Nodo Principal
 Se encarga de recibir el frame (enviado por el cliente), y mediante una función hash determina a cuál nodo almacenamiento se debe reenviar el frame. También se encarga de enviar al cliente la validación de recepción de la solicitud (Acuse), en el caso de la función Read, añadido al Acuse se enviará la información solicitada.
 
 ### Nodo Almacenamiento
