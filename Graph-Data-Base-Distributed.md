@@ -68,6 +68,7 @@ Recibe el frame de parte del Nodo Principal, extrae los componentes del frame si
   > _$ GDBD R Julio I_
 
 ## Progreso del Proyecto
+### Interpretacion de consultas y generacion de protocolos
 ![Generacion de Protocolos](https://github.com/aleax888/RC-ProyectoFinal/blob/main/Images/protocolos_generados.png)
 
 
